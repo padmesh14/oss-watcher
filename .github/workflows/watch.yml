@@ -1,0 +1,33 @@
+name: OSS Issue Watcher
+
+on:
+  schedule:
+    - cron: '*/10 * * * *' # Runs every 10 minutes
+  workflow_dispatch: # Lets you run it manually anytime
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run watcher once
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.MY_GITHUB_TOKEN }}
+          WATCHER_STATE: .watcher_state.json
+        run: python oss_issue_watcher.py watch --once --keywords python docs
+
+      - name: Save state file
+        run: |
+          if [ -f .watcher_state.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add .watcher_state.json
+            git diff --staged --quiet || git commit -m "Update watcher state" && git push
+          fi
