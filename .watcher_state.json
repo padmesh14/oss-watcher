@@ -46,7 +46,10 @@
    5497,
    5499,
    5500,
-   5504
+   5504,
+   5505,
+   5507,
+   5509
   ],
   "openvinotoolkit/nncf": [
    4291,
@@ -92,10 +95,10 @@
   ]
  },
  "etags": {
-  "openvinotoolkit/openvino": "\"44f5775198e21ede0fe6353ee1606b38e9ad5ed14749a976e074055ad6bdf791\"",
-  "openvinotoolkit/openvino.genai": "\"ed5b16d83951b2b9ead3936ef9aaf07429d760c8166f3f18e41fbb053d7a54b4\"",
+  "openvinotoolkit/openvino": "\"bcdec91a48bdf39c4190374dc3a01b2babbe44fd9b82a409bd7ae8f1426c65df\"",
+  "openvinotoolkit/openvino.genai": "\"db1d244930aa6ee088cb81aed4a718fc13a6b0897064e3d187209befa08f5dbc\"",
   "openvinotoolkit/nncf": "\"8be6264d1337f4ce357214138c157b8c4e7cecdff3673a1f764a9a44d341ef66\"",
-  "openvinotoolkit/model_server": "\"680e87e7db45cfa2ff2d4290617a553237386080faa1425303a135e4e31d971d\"",
+  "openvinotoolkit/model_server": "\"1eaecaa81ab1ba8cb1169af3e5048afd39f128bed36d93e3ece7632768789ab9\"",
   "openvinotoolkit/openvino_tokenizers": "\"b8ef110929a78b43fcb8f1dceb55d94dd676a2e406a3ac79896df873e121a4b3\""
  },
  "claims": [],
