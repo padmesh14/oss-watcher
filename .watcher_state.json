@@ -104,9 +104,9 @@
   ]
  },
  "etags": {
-  "openvinotoolkit/openvino": "\"98c813d6980909a35811f4f46c7bd77f90e755b6865cdfe66439140f72e38744\"",
+  "openvinotoolkit/openvino": "\"d1815a2e7509210e4e000f40fa8adeeae692749a2153800c1f21b84af8e15e9e\"",
   "openvinotoolkit/openvino.genai": "\"e2bf83dc436c15095a317715d0ccc0fce6273449fb3a8cb006bd934452b41ff6\"",
-  "openvinotoolkit/nncf": "\"095a636cd50af002a24a9a81f263afc8ac4bb6a9d80e8ed7d2a059e5e7b75e2f\"",
+  "openvinotoolkit/nncf": "\"143acef0c9798f3f7925cfbe37ee3e0c2c8ce0a0f9ac4220f02215d58fec1cd9\"",
   "openvinotoolkit/model_server": "\"c29750812af1096e12114820197e9ab18252878802a28cdee00e741e00eccadb\"",
   "openvinotoolkit/openvino_tokenizers": "\"41bf756dc25a308da7a36c3f8ff9d0559c3c20016d4be03f0d9d7048375a350a\""
  },
