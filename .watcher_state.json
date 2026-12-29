@@ -47,7 +47,11 @@
    41705,
    41709,
    41710,
-   41715
+   41715,
+   41733,
+   41736,
+   41741,
+   41745
   ],
   "openvinotoolkit/openvino.genai": [
    5412,
@@ -95,7 +99,9 @@
    4943,
    4947,
    4968,
-   4970
+   4970,
+   4973,
+   4977
   ],
   "openvinotoolkit/openvino_tokenizers": [
    730,
@@ -123,10 +129,10 @@
   ]
  },
  "etags": {
-  "openvinotoolkit/openvino": "\"ef0464bf81ef896fe39214fc6e7b3f4eb392782e4a37671a4b41f0caf07aaa76\"",
-  "openvinotoolkit/openvino.genai": "\"262f985f13b7bb7d4d2f34809aefa0e3d42cb703a882e4dea11dea59dd890e9f\"",
-  "openvinotoolkit/nncf": "\"3b2479b1b05c2f9d7a466bb271e76defb1998a287fc884132a4407c5e3d20f6c\"",
-  "openvinotoolkit/model_server": "\"41af29a8efb50ea268cc44db7675086f312aaaa4af10ee2ec579ebe0b77bc57b\"",
+  "openvinotoolkit/openvino": "\"4e4af45e2f151c9aaae58eaf209f2e5637828b876d7865bc668a2c006c8a142d\"",
+  "openvinotoolkit/openvino.genai": "\"f7df41c5a1ca23140d112c67179b439a11fec66c904d89b1a066b514f939ce8e\"",
+  "openvinotoolkit/nncf": "\"a75addc9fb07fae46e2d36752cb32076653c98dc4bead3baeae86a0fce16419c\"",
+  "openvinotoolkit/model_server": "\"9a035659f8bea3f411c8fc072e68b12e4fdb19f1a75e15fb635b64a8d04cd392\"",
   "openvinotoolkit/openvino_tokenizers": "\"eaf92e2f62fbff525ceb5ecad15482c9fd2e145ce271fa9379206f8931d2fffe\""
  },
  "claims": [],
