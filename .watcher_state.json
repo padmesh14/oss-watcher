@@ -80,7 +80,8 @@
    5517,
    5519,
    5532,
-   5535
+   5535,
+   5550
   ],
   "openvinotoolkit/nncf": [
    4291,
@@ -131,8 +132,8 @@
   ]
  },
  "etags": {
-  "openvinotoolkit/openvino": "\"307674526dd6bd049b464c28d0da6278bc5e82e3895b099b55e0e18520be6c70\"",
-  "openvinotoolkit/openvino.genai": "\"0a9f003cd9e2494bfc5c0e86368dfde6bebfa5f7b95bfa59fbd718fe05cba475\"",
+  "openvinotoolkit/openvino": "\"128cfbc0f00e2b4c771da76d36993d14da494989ace05a0edcb95b9a0bbefe4d\"",
+  "openvinotoolkit/openvino.genai": "\"b7e1b3c90d0e5b73c6f15fbf3d3eac527f7cf0de7e5731a0b84ff10ab7319db5\"",
   "openvinotoolkit/nncf": "\"a75addc9fb07fae46e2d36752cb32076653c98dc4bead3baeae86a0fce16419c\"",
   "openvinotoolkit/model_server": "\"eb30edcb1bd85bfa4932113749f55540d43133668898aff7bf680b79198c8bcc\"",
   "openvinotoolkit/openvino_tokenizers": "\"eaf92e2f62fbff525ceb5ecad15482c9fd2e145ce271fa9379206f8931d2fffe\""
