@@ -173,10 +173,10 @@
   ]
  },
  "etags": {
-  "openvinotoolkit/openvino": "\"2ba08072c5db19ecca28d52fc3b3b3f3e2e149666d8951ef5ea50b704a8f05f0\"",
-  "openvinotoolkit/openvino.genai": "\"b7b29d9e2d175bf7576135be75beeeaa053996d93af195f6092c08e77cf686de\"",
+  "openvinotoolkit/openvino": "\"1fbfc48985827d5e75874717acd2aa319ac8f94989492ea8ba57799188af8069\"",
+  "openvinotoolkit/openvino.genai": "\"cbe3f25ab27806f286b0a522a9615893e5862a83eb3dbaf17693076fe5f07144\"",
   "openvinotoolkit/nncf": "\"2516a972b7dbe6a0e9750760daa35c77cdb756b4978997235cba8a10937f0a0d\"",
-  "openvinotoolkit/model_server": "\"8b56afe3f2ecef6ed540abf2dd8c4260154fb48218ea6cc39c3dd3b0cb38f129\"",
+  "openvinotoolkit/model_server": "\"da98e6b4537fb35ec730d93e52a7a9991fed5eb3e4afe50fd50a311c496f3c84\"",
   "openvinotoolkit/openvino_tokenizers": "\"66e3c35e25575e2526ca99f6f9b30961d2e5b45a9d0e1f984fe4e5bfc3da9072\""
  },
  "claims": [],
